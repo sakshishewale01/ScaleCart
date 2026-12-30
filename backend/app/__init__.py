@@ -1,0 +1,1 @@
+"""ScaleCart backend application package."""
